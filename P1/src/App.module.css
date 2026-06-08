@@ -1,0 +1,137 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  place-self: center;
+  width: 100%;
+  max-width: 450px;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  padding: 2rem;
+  gap: 1rem;
+}
+
+.icones {
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+.opcoes {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.6rem;
+  gap: 0.5rem;
+  border: 1.5px solid #000000;
+  border-radius: 1.5rem;
+  width: 100%;
+}
+.opcoes:hover {
+  background-color: #f0f0f0;
+  cursor: pointer;
+}
+
+.blocoGoogle {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.blocoGoogleImg {
+  border-radius: 50%;
+}
+
+.blocoGoogleEmail {
+  color: #666666;
+}
+
+.blocoGoogleText {
+  font-size: 0.75rem;
+  line-height: 0.8rem;
+}
+
+.opcoesGoogle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.6rem;
+  gap: 0.5rem;
+  border: 1.5px solid #000000;
+  border-radius: 1.5rem;
+  width: 100%;
+}
+.opcoesGoogle:hover {
+  background-color: #f0f0f0;
+  cursor: pointer;
+}
+
+.divisoria {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  place-self: stretch;
+}
+
+.barra {
+  width: 100%;
+  height: 1px;
+  background-color: #ccc;
+}
+
+.termos {
+  font-size: 0.8rem;
+}
+
+.login {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  width: 100%;
+}
+
+.input {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1.5px solid #000000;
+  border-radius: 0.25rem;
+}
+
+.inputIcone {
+  background-image: url("./assets/eye_icon.svg");
+  background-repeat: no-repeat;
+  background-position: right 0.5rem center;
+  background-size: 2rem;
+  width: 100%;
+  padding: 0.8rem;
+  border: 1.5px solid #000000;
+  border-radius: 0.25rem;
+}
+
+.checkbox {
+  padding: 0.5rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.checkbox input {
+  width: 1.5rem;
+  height: 1.5em;
+}
+
+.botao {
+  width: 100%;
+  padding: 1rem;
+  background-color: #0073b1;
+  color: #fff;
+  border: none;
+  border-radius: 1.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+.botao:hover {
+  background-color: #005582;
+}

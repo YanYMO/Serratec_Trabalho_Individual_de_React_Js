@@ -1,0 +1,19 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  padding: 2rem 3rem;
+}
+
+.logo {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 9rem;
+  height: auto;
+}

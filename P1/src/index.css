@@ -1,0 +1,36 @@
+:root {
+  * {
+    box-sizing: border-box;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+  }
+
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-size: 0.875rem;
+
+  background-color: #ffffff;
+
+  a {
+    color: #0073b1;
+    text-decoration: none;
+  }
+  a:hover {
+    color: #005582;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  * {
+    box-sizing: border-box;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+  }
+}
