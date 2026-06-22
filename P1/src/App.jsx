@@ -6,6 +6,18 @@ import windows from "./assets/windows.svg";
 import apple from "./assets/apple.svg";
 import { Header } from "./components/Header";
 import { Footer } from "./components/Footer";
+import HomeContainer from "./components/ContainerHome";
+import Icones from "./components/Icones";
+import BlocoGoogle from "./components/BlocoGoogle";
+import OpcoesGoogle from "./components/OpcoesGoogle";
+import Opcoes from "./components/Opcoes";
+import Divisoria from "./components/Divisoria";
+import Input from "./components/Input";
+import CheckBox from "./components/CheckBox";
+import Termos from "./components/Termos";
+import Barra from "./components/Barra";
+import Login from "./components/Login";
+import Button from "./components/Button";
 
 function App() {
   const [click, setClick] = useState(false);
@@ -21,96 +33,92 @@ function App() {
     <>
       <Header />
 
-      <div className={styles.container}>
+      <HomeContainer>
         <h1>Entrar</h1>
         <p>
           Novo usuário do Linkedin? <a href="#">Cadastre-se agora</a>
         </p>
 
-        <div className={styles.opcoesGoogle}>
-          <div className={styles.blocoGoogle}>
-            <div className={styles.icones}>
+        <OpcoesGoogle>
+          <BlocoGoogle>
+            <Icones>
               <img
                 className={styles.blocoGoogleImg}
                 src={perfil}
                 alt="Imagem de perfil"
               />
-            </div>
+            </Icones>
             <div className={styles.blocoGoogleText}>
               <p>Continuar como Yan</p>
               <p className={styles.blocoGoogleEmail}>yanmartinsd3@gmail.com</p>
             </div>
-          </div>
-          <div className={styles.icones}>
+          </BlocoGoogle>
+          <Icones>
             <img src={google} alt="Imagem do Google" />
-          </div>
-        </div>
+          </Icones>
+        </OpcoesGoogle>
 
-        <div className={styles.opcoes}>
-          <div className={styles.icones}>
+        <Opcoes>
+          <Icones>
             <img src={windows} alt="Imagem do Windows" />
-          </div>
+          </Icones>
           <p>Entrar com a Microsoft</p>
-        </div>
+        </Opcoes>
 
-        <div className={styles.opcoes}>
-          <div className={styles.icones}>
+        <Opcoes>
+          <Icones>
             <img src={apple} alt="Imagem da Apple" />
-          </div>
+          </Icones>
           <p>Entrar com a Apple</p>
-        </div>
+        </Opcoes>
 
-        <p className={styles.termos}>
+        <Termos>
           Ao continuar, você aceita o <a href="#">Contrato do Usuário</a>, a{" "}
           <a href="#">Política de Privacidade</a> e a{" "}
           <a href="#">Política de Cookies</a> do LinkedIn.
-        </p>
+        </Termos>
 
-        <div className={styles.divisoria}>
-          <div className={styles.barra}></div>
+        <Divisoria>
+          <Barra />
           <p>ou</p>
-          <div className={styles.barra}></div>
-        </div>
+          <Barra />
+        </Divisoria>
 
-        <div className={styles.login}>
+        <Login>
           <p>E-mail ou telefone</p>
-          <input
-            className={styles.input}
+          <Input
             type="email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
           />
-        </div>
+        </Login>
 
-        <div className={styles.login}>
+        <Login>
           <p>Senha</p>
-          <input
-            className={styles.inputIcone}
+          <Input
             type="password"
             value={senha}
             onChange={(e) => setSenha(e.target.value)}
           />
-        </div>
+        </Login>
 
         <a href="#">Esqueceu a senha?</a>
 
-        <div className={styles.checkbox}>
-          <input
-            className={styles.checkboxInput}
+        <CheckBox>
+          <Input
             type="checkbox"
             id="remember"
           />
           <label htmlFor="remember">Manter acesso</label>
-        </div>
+        </CheckBox>
 
-        <button
+        <Button
           type="button"
-          className={styles.botao}
           onClick={() => setClick(true)}
         >
           Entrar
-        </button>
-      </div>
+        </Button>
+      </HomeContainer>
 
       <Footer />
     </>
